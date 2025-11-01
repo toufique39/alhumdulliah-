@@ -1,0 +1,8 @@
+{
+    "telegram_token": "7974373505:AAEx7gRj-NqFZCeMdGR-g0F8AB7InhSIPps",
+    "admin_chat_id": 1715934436,
+    "orange_socket_url": "wss://www.orangecarrier.com/live/calls",
+    "audio_base_url": "https://www.orangecarrier.com/live/calls/sound",
+    "check_interval": 5,
+    "python_version": "3.10.12"
+}
